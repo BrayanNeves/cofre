@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cofre Secreto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <p class="subtitulo">EST. 1920 • OLD BANK</p>
+            <h1>COFRE SECRETO</h1>
+            <p class="descricao">Descubra a combinação e revele o tesouro.</p>
+        </header>
+
+        <section class="cofre-area">
+            <div class="cofre" id="cofre">
+
+                <div class="aro-externo">
+                    <div class="aro-interno">
+
+                        <div class="parafuso p1"></div>
+                        <div class="parafuso p2"></div>
+                        <div class="parafuso p3"></div>
+                        <div class="parafuso p4"></div>
+
+                        <div class="porta">
+                            <div class="placa">
+                                <span>OLD BANK</span>
+                                <strong>1920</strong>
+                            </div>
+
+                            <div class="disco">
+                                <div class="disco-centro">
+                                    <span>✦</span>
+                                </div>
+                                <div class="ponteiro"></div>
+                            </div>
+
+                            <div class="fechadura">
+                                <div></div>
+                            </div>
+
+                            <div class="macaneta"></div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            <p class="status" id="statusCofre"> COFRE BLOQUEADO</p>
+        </section>
+
+        <section class="painel">
+            <h2>DESCUBRA A SENHA</h2>
+            <p>Digite um número entre 1 e 50.</p>
+
+            <input
+                type="number"
+                id="numero"
+                min="1"
+                max="50"
+                placeholder="?"
+            >
+
+            <button id="tentar">TENTAR ABRIR</button>
+
+            <p id="mensagem" aria-live="polite">
+                Aguardando combinação...
+            </p>
+
+            <div class="tentativas">
+                <div>
+                    <span>TENTATIVAS USADAS</span>
+                    <strong id="usadas">0</strong>
+                </div>
+                <div>
+                    <span>RESTANTES</span>
+                    <strong id="restantes">7</strong>
+                </div>
+            </div>
+
+            <div class="barra">
+                <div id="progresso"></div>
+            </div>
+
+            <button id="reiniciar" class="reiniciar">
+                ↻ NOVO JOGO
+            </button>
+        </section>
+
+        <footer>
+            <p>✦ SEGURANÇA E TRADIÇÃO DESDE 1920 ✦</p>
+        </footer>
+
+    </main>
+
+    <!-- Tela suspensa de sucesso -->
+
+    <div class="overview" id="overview">
+        <div class="modal">
+            <div class="icone-sucesso">✦</div>
+            <h2>COFRE DESBLOQUEADO!</h2>
+            <p>Parabéns! Você descobriu a combinação secreta.</p>
+            <div class="resultado">
+                Tentativas utilizadas:
+                <strong id="resultadoTentativas">0</strong>
+            </div>
+            <button id="jogarNovamente">JOGAR NOVAMENTE</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
